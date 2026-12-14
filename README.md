@@ -16,7 +16,7 @@ A beautiful, responsive weather application built with Angular that displays rea
 
 ### Prerequisites
 
-- Node.js (v14 or higher)
+- Node.js (^22.22.3, ^24.15.0 or >=26)
 - Angular CLI (`npm install -g @angular/cli`)
 - OpenWeatherMap API key ([Get one free here](https://openweathermap.org/api))
 
@@ -34,7 +34,7 @@ A beautiful, responsive weather application built with Angular that displays rea
    ```
 
 3. **Set up environment**
-   Create `src/environment.ts` and add your API key:
+   Create `environment.ts` in the project root and add your API key:
    ```typescript
    export const environment = {
      production: false,
@@ -101,7 +101,7 @@ ng generate service service-name
 
 ### Build for Production
 ```bash
-ng build --prod
+ng build
 ```
 Build artifacts will be stored in the `dist/` directory.
 
